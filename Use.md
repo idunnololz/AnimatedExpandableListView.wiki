@@ -8,10 +8,10 @@
 ##Using the widget
 
 0. In the desired layout file, you can add the AnimatedExpandableListView widget to the layout by creating a tag of the form
-```
-<com.idunnololz.widgets.AnimatedExpandableListView
+    ```
+        <com.idunnololz.widgets.AnimatedExpandableListView
         ... />
-```
+    ```
 0. The AnimatedExpandableListView has exactly the same interface as the standard Android ExpandableListView widget with a few differences. The AnimatedExpandableListView has the extra functions `expandGroupWithAnimation` and `collapseGroupWithAnimation`. Also, the AnimatedExpandableListView must be used with a AnimatedExpandableListAdapter. Examples of this could be found in the [sample source](https://github.com/idunnololz/AnimatedExpandableListView/blob/master/src/com/example/animatedexpandablelistview/MainActivity.java).
 
 ##Migrating from ExpandableListView to AnimatedExpandableListView
