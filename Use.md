@@ -1,7 +1,7 @@
 ##Integration
 
-0. Open up your Android project and create a new package in your project called *com.idunnololz.widgets*.
-0. Create a new Java source file in this package with the name *AnimatedExpandableListView*.
+0. Open up your Android project and create a new package in your project called **com.idunnololz.widgets**.
+0. Create a new Java source file in this package with the name **AnimatedExpandableListView**.
 0. Copy the source file [here] (https://github.com/idunnololz/AnimatedExpandableListView/blob/master/src/com/idunnololz/widgets/AnimatedExpandableListView.java) and paste it into the source file you just created in in step 2.
 0. You may now use this widget in your Android project.
 
